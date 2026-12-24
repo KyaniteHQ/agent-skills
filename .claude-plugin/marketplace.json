@@ -79,7 +79,7 @@
         "source": "github",
         "repo": "KyaniteHQ/modern-seo"
       },
-      "description": "Primary-source SEO and agentic-web guidance grounded in Google's AI optimization guide and Chrome's agentic-browsing docs. Covers the two-surface model: ranking in Google Search/AI features, and being usable by AI agents (WebMCP, Lighthouse agentic-browsing, UCP)."
+      "description": "Answers SEO questions, audits websites and fixes search problems from a local copy of Google's Search documentation, naming the page behind each answer. Also covers ChatGPT, Perplexity, Copilot, Bing, Merchant Center, Google Business Profile and sites that AI agents use."
     },
     {
       "name": "gbp-optimize",
